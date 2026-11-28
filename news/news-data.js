@@ -5,6 +5,24 @@
    Used by news-article.js to build the related-articles block. */
 var BAYT_NEWS_DATA = [
   {
+    "slug": "guselkumab-psoriatic-arthritis-spine",
+    "img": "hero-guselkumab-psoriatic-arthritis-spine.webp",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "date": "2026-11-28",
+    "cat": {
+      "ar": "المفاصل والروماتيزم",
+      "en": "Joints and rheumatism",
+      "fr": "Articulations et rhumatisme"
+    },
+    "ar": "غوسيلكوماب يخفف ألم العمود الفقري وتيبّسه في التهاب المفاصل الصدفي المحوري",
+    "en": "Guselkumab Eases Spinal Pain and Stiffness in Axial Psoriatic Arthritis",
+    "fr": "Le guselkumab soulage la douleur et la raideur du rachis dans le rhumatisme psoriasique axial"
+  },
+  {
     "slug": "sugar-rationing-first-1000-days-aging",
     "img": "hero-sugar-rationing-first-1000-days-aging.webp",
     "langs": [
