@@ -5,6 +5,24 @@
    Used by news-article.js to build the related-articles block. */
 var BAYT_NEWS_DATA = [
   {
+    "slug": "us-pointer-heart-brain-health",
+    "img": "hero-us-pointer-heart-brain-health.webp",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "date": "2026-11-29",
+    "cat": {
+      "ar": "صحة الدماغ ونمط الحياة",
+      "en": "Brain health and lifestyle",
+      "fr": "Santé du cerveau et mode de vie"
+    },
+    "ar": "تحسين صحة القلب يحسّن صحة الدماغ: نتائج جديدة من دراسة U.S. POINTER",
+    "en": "Improving heart health improves brain health: new results from the U.S. POINTER study",
+    "fr": "Améliorer la santé du cœur améliore celle du cerveau : nouveaux résultats de l'étude U.S. POINTER"
+  },
+  {
     "slug": "avocado-mango-prediabetes-heart",
     "img": "hero-avocado-mango-prediabetes-heart.webp",
     "langs": [
