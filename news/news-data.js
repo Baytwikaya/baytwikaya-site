@@ -5,6 +5,24 @@
    Used by news-article.js to build the related-articles block. */
 var BAYT_NEWS_DATA = [
   {
+    "slug": "avocado-mango-prediabetes-heart",
+    "img": "hero-avocado-mango-prediabetes-heart.webp",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "date": "2026-11-29",
+    "cat": {
+      "ar": "التغذية وصحة القلب",
+      "en": "Nutrition and heart health",
+      "fr": "Nutrition et santé du cœur"
+    },
+    "ar": "أفوكادو ومانجو كل يوم: تحسّن وظيفة الأوعية الدموية لدى المصابين بمقدمات السكري",
+    "en": "An avocado and a mango a day: better blood-vessel function in adults with prediabetes",
+    "fr": "Un avocat et une mangue par jour : une meilleure fonction des vaisseaux sanguins chez les prédiabétiques"
+  },
+  {
     "slug": "physical-activity-paradox-dementia",
     "img": "hero-physical-activity-paradox-dementia.webp",
     "langs": [
