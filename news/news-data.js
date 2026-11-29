@@ -5,6 +5,24 @@
    Used by news-article.js to build the related-articles block. */
 var BAYT_NEWS_DATA = [
   {
+    "slug": "rheumatoid-arthritis-ai-early-detection",
+    "img": "hero-rheumatoid-arthritis-ai-early-detection.webp",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "ar": "الروماتويد يبدأ قبل الألم بسنوات: هل يكشف الذكاء الاصطناعي المرض مبكراً؟",
+    "en": "Rheumatoid arthritis starts years before the pain: can AI detect it early?",
+    "fr": "La polyarthrite rhumatoïde commence des années avant la douleur : l’IA peut-elle la détecter tôt ?",
+    "date": "2026-11-29",
+    "cat": {
+      "ar": "الروماتويد والذكاء الاصطناعي",
+      "en": "Rheumatoid arthritis and AI",
+      "fr": "Polyarthrite rhumatoïde et intelligence artificielle"
+    }
+  },
+  {
     "slug": "guselkumab-psoriatic-arthritis-spine",
     "img": "hero-guselkumab-psoriatic-arthritis-spine.webp",
     "langs": [
