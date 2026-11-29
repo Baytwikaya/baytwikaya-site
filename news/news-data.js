@@ -5,6 +5,24 @@
    Used by news-article.js to build the related-articles block. */
 var BAYT_NEWS_DATA = [
   {
+    "slug": "physical-activity-paradox-dementia",
+    "img": "hero-physical-activity-paradox-dementia.webp",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "date": "2026-11-29",
+    "cat": {
+      "ar": "الخرف والنشاط البدني",
+      "en": "Dementia and physical activity",
+      "fr": "Démence et activité physique"
+    },
+    "ar": "ليست كل حركة تحمي الدماغ: رياضة وقت الفراغ تخفض خطر الخرف ونشاط العمل يرفعه",
+    "en": "Not all movement protects the brain: leisure exercise lowers dementia risk, work activity raises it",
+    "fr": "Tout mouvement ne protège pas le cerveau : le sport de loisir réduit le risque de démence, le travail physique l'augmente"
+  },
+  {
     "slug": "semaglutide-children-obesity-step-young",
     "img": "hero-semaglutide-children-obesity-step-young.webp",
     "langs": [
