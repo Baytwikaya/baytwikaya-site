@@ -5,6 +5,24 @@
    Used by news-article.js to build the related-articles block. */
 var BAYT_NEWS_DATA = [
   {
+    "slug": "semaglutide-children-obesity-step-young",
+    "img": "hero-semaglutide-children-obesity-step-young.webp",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "date": "2026-11-29",
+    "cat": {
+      "ar": "السمنة والأطفال",
+      "en": "Obesity and children",
+      "fr": "Obésité et enfants"
+    },
+    "ar": "سيماغلوتايد يخفض مؤشر كتلة الجسم 13.5% لدى الأطفال من 6 إلى 11 عاماً المصابين بالسمنة",
+    "en": "Semaglutide cuts BMI by 13.5% in children aged 6 to 11 with obesity",
+    "fr": "Le sémaglutide réduit l'IMC de 13,5 % chez les enfants de 6 à 11 ans atteints d'obésité"
+  },
+  {
     "slug": "rheumatoid-arthritis-ai-early-detection",
     "img": "hero-rheumatoid-arthritis-ai-early-detection.webp",
     "langs": [

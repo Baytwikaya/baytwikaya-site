@@ -2,6 +2,39 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baytwikaya.site/news/semaglutide-children-obesity-step-young</loc>
+    <news:news>
+      <news:publication>
+        <news:name>بيت الوقاية</news:name>
+        <news:language>ar</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-29</news:publication_date>
+      <news:title>سيماغلوتايد يخفض مؤشر كتلة الجسم 13.5% لدى الأطفال من 6 إلى 11 عاماً المصابين بالسمنة</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baytwikaya.site/en/news/semaglutide-children-obesity-step-young</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Bayt Wiqaya</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-29</news:publication_date>
+      <news:title>Semaglutide cuts BMI by 13.5% in children aged 6 to 11 with obesity</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baytwikaya.site/fr/news/semaglutide-children-obesity-step-young</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Bayt Wiqaya</news:name>
+        <news:language>fr</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-29</news:publication_date>
+      <news:title>Le sémaglutide réduit l'IMC de 13,5 % chez les enfants de 6 à 11 ans atteints d'obésité</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baytwikaya.site/news/rheumatoid-arthritis-ai-early-detection</loc>
     <news:news>
       <news:publication>
