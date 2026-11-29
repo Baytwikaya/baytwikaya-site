@@ -5,6 +5,24 @@
    Used by news-article.js to build the related-articles block. */
 var BAYT_NEWS_DATA = [
   {
+    "slug": "giredestrant-breast-cancer-fda-approval",
+    "img": "hero-giredestrant-breast-cancer-fda-approval.webp",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "date": "2026-11-29",
+    "cat": {
+      "ar": "السرطان والأدوية الجديدة",
+      "en": "Cancer and new medicines",
+      "fr": "Cancer et nouveaux médicaments"
+    },
+    "ar": "موافقتان في أسبوع واحد على دواء جديد لسرطان الثدي: ما الذي تغيّر مع غيرديسترانت؟",
+    "en": "Two approvals in one week for a new breast cancer drug: what changes with giredestrant?",
+    "fr": "Deux autorisations en une semaine pour un nouveau médicament du cancer du sein : que change le girédestrant ?"
+  },
+  {
     "slug": "us-pointer-heart-brain-health",
     "img": "hero-us-pointer-heart-brain-health.webp",
     "langs": [
