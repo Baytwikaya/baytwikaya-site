@@ -210,6 +210,7 @@
     var grid = document.getElementById('related-grid');
     var list = window.BAYT_NEWS || [];
     if (!section || !grid || !list.length) return;
+    if (grid.children.length) return; // static block already rendered server-side
     var slug = articleSlug();
     var picks = [];
     for (var i = 0; i < list.length && picks.length < 3; i++) {
