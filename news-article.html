@@ -195,7 +195,7 @@ fetch('https://raw.githubusercontent.com/'+OWNER+'/'+REPO+'/'+BRANCH+'/content/a
   document.getElementById('meta').textContent=meta.join(' · ');
   if(p.data.cover){
     var cv=p.data.cover.indexOf('http')===0 ? p.data.cover : BASE+p.data.cover;
-    var img=document.getElementById('cover'); img.src=cv; img.style.display='block';
+    var img=document.getElementById('cover'); img.src=cv; img.alt=p.data.title||slug; img.style.display='block';
   }
   document.getElementById('body').innerHTML=md(p.body);
   status.style.display='none';

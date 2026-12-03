@@ -117,7 +117,7 @@
       if (tabIndex) link.setAttribute('tabindex', '-1');
       var img = document.createElement('img');
       img.src = imgPrefix + a.img;
-      img.alt = '';
+      img.alt = a[lang] || '';
       var span = document.createElement('span');
       span.textContent = a[lang];
       link.appendChild(img);

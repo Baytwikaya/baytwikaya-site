@@ -114,7 +114,7 @@ nav a.nav-neon::after,div#mobile-menu a.nav-neon::after{content:"";position:abso
                     <a href="guides" class="whitespace-nowrap text-gray-700 hover:text-teal-600 font-semibold transition">الأدلة</a>
                     <a href="centers" class="whitespace-nowrap nav-neon text-gray-700 hover:text-teal-600 transition">🏢 أصحاب المراكز</a>
                 </nav>
-                <div class="relative flex-shrink-0"><button type="button" id="langBtn" class="flex items-center gap-1.5 text-teal-700 hover:text-teal-900 font-semibold px-2 py-1 rounded-lg hover:bg-teal-50 focus:outline-none" aria-haspopup="true" aria-expanded="false" aria-label="Language"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.7 3.8 9S14.5 18.4 12 21c-2.5-2.6-3.8-5.7-3.8-9S9.5 5.6 12 3z"/></svg><span>AR</span><span aria-hidden="true">⌄</span></button><div id="langMenu" hidden class="absolute left-0 top-full mt-2 w-52 bg-white rounded-lg shadow-xl border border-gray-100 py-1 z-50"><a href="news" aria-current="true" class="flex items-center gap-2 px-3 py-2 text-gray-700 hover:bg-teal-50 hover:text-teal-700 font-semibold font-bold text-teal-700"><img src="assets/flags/ma.png" alt="" style="width:22px;height:16px;object-fit:cover;border-radius:3px;flex-shrink:0"><span>AR</span><span>العربية</span><span class="ml-auto" aria-hidden="true">✓</span></a><a href="en/news" class="flex items-center gap-2 px-3 py-2 text-gray-700 hover:bg-teal-50 hover:text-teal-700 font-semibold"><img src="assets/flags/gb.png" alt="" style="width:22px;height:16px;object-fit:cover;border-radius:3px;flex-shrink:0"><span>EN</span><span>English</span></a><a href="fr/news" class="flex items-center gap-2 px-3 py-2 text-gray-700 hover:bg-teal-50 hover:text-teal-700 font-semibold"><img src="assets/flags/fr.png" alt="" style="width:22px;height:16px;object-fit:cover;border-radius:3px;flex-shrink:0"><span>FR</span><span>Français</span></a></div></div>
+                <div class="relative flex-shrink-0"><button type="button" id="langBtn" class="flex items-center gap-1.5 text-teal-700 hover:text-teal-900 font-semibold px-2 py-1 rounded-lg hover:bg-teal-50 focus:outline-none" aria-haspopup="true" aria-expanded="false" aria-label="Language"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.7 3.8 9S14.5 18.4 12 21c-2.5-2.6-3.8-5.7-3.8-9S9.5 5.6 12 3z"/></svg><span>AR</span><span aria-hidden="true">⌄</span></button><div id="langMenu" hidden class="absolute left-0 top-full mt-2 w-52 bg-white rounded-lg shadow-xl border border-gray-100 py-1 z-50"><a href="news" aria-current="true" class="flex items-center gap-2 px-3 py-2 text-gray-700 hover:bg-teal-50 hover:text-teal-700 font-semibold font-bold text-teal-700"><img src="assets/flags/ma.png" alt="العربية" style="width:22px;height:16px;object-fit:cover;border-radius:3px;flex-shrink:0"><span>AR</span><span>العربية</span><span class="ml-auto" aria-hidden="true">✓</span></a><a href="en/news" class="flex items-center gap-2 px-3 py-2 text-gray-700 hover:bg-teal-50 hover:text-teal-700 font-semibold"><img src="assets/flags/gb.png" alt="English" style="width:22px;height:16px;object-fit:cover;border-radius:3px;flex-shrink:0"><span>EN</span><span>English</span></a><a href="fr/news" class="flex items-center gap-2 px-3 py-2 text-gray-700 hover:bg-teal-50 hover:text-teal-700 font-semibold"><img src="assets/flags/fr.png" alt="Français" style="width:22px;height:16px;object-fit:cover;border-radius:3px;flex-shrink:0"><span>FR</span><span>Français</span></a></div></div>
             </div>
             <div id="mobile-menu" class="hidden lg:hidden bg-white border-t border-teal-100 flex-col py-4 px-6 space-y-4">
                 <a href="/" class="block text-gray-700 font-semibold text-lg border-b border-gray-100 pb-2">الرئيسية</a>
@@ -167,6 +167,7 @@ nav a.nav-neon::after,div#mobile-menu a.nav-neon::after{content:"";position:abso
     <main class="flex-grow py-12 px-4 w-full">
         <div class="max-w-5xl mx-auto">
             <div class="text-center mb-12">
+                <h1 class="text-3xl md:text-5xl font-bold text-teal-900 mb-4">أخبار في عالم الصحة</h1>
 <!-- BAYT-NEWS-TABS: dynamic news tabs (Top / Latest / For you) — DO NOT REMOVE. Wired by news/news-hub.js. When updating hero/grid/picks/ticker, leave this block untouched. -->
 <div id="news-tabs" class="flex flex-wrap items-center justify-center gap-2 mb-4" role="tablist">
   <button type="button" data-tab="top" role="tab" aria-selected="false" class="px-4 py-2 rounded-full font-bold transition bg-white text-teal-900 border border-teal-200 shadow hover:bg-amber-50">أهم الأخبار</button>
@@ -1447,7 +1448,7 @@ fetch('https://api.github.com/repos/'+OWNER+'/'+REPO+'/contents/content/articles
       var cover=a.cover ? (a.cover.indexOf('http')===0 ? a.cover : BASE+a.cover) : '';
       var href='news-article?slug='+encodeURIComponent(a.slug);
       return '<article class="bg-white rounded-3xl shadow-xl overflow-hidden border-t-8 border-teal-700 flex flex-col">'
-        +(cover?'<a href="'+href+'"><img src="'+esc(cover)+'" alt="" class="w-full h-56 object-cover"></a>':'')
+        +(cover?'<a href="'+href+'"><img src="'+esc(cover)+'" alt="'+esc(a.title)+'" class="w-full h-56 object-cover"></a>':'')
         +'<div class="p-6 flex flex-col flex-grow">'
         +(a.date?'<p class="text-gray-400 text-sm mb-2">'+fmtDate(a.date)+'</p>':'')
         +'<h2 class="text-2xl font-bold text-teal-900 mb-3 leading-snug"><a href="'+href+'" class="hover:underline">'+esc(a.title)+'</a></h2>'
@@ -1463,7 +1464,7 @@ fetch('https://api.github.com/repos/'+OWNER+'/'+REPO+'/contents/content/articles
       var tItem=function(a,tab){
         var href='news-article?slug='+encodeURIComponent(a.slug);
         var cover=a.cover ? (a.cover.indexOf('http')===0 ? a.cover : BASE+a.cover) : '';
-        return '<a class="news-ticker-item" href="'+href+'"'+tab+'>'+(cover?'<img src="'+esc(cover)+'" alt="">':'')+'<span>'+esc(a.title)+'</span></a>';
+        return '<a class="news-ticker-item" href="'+href+'"'+tab+'>'+(cover?'<img src="'+esc(cover)+'" alt="'+esc(a.title)+'">':'')+'<span>'+esc(a.title)+'</span></a>';
       };
       t1.insertAdjacentHTML('beforeend', arts.map(function(a){ return tItem(a,''); }).join(''));
       t2.insertAdjacentHTML('beforeend', arts.map(function(a){ return tItem(a,' tabindex="-1"'); }).join(''));
