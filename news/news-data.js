@@ -5,6 +5,24 @@
    Used by news-article.js to build the related-articles block. */
 var BAYT_NEWS_DATA = [
   {
+    "slug": "late-night-eating-sleep-gut-health",
+    "img": "hero-late-night-eating-sleep-gut-health.webp",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "date": "2026-12-04",
+    "cat": {
+      "ar": "النوم وصحة الأمعاء",
+      "en": "Sleep and gut health",
+      "fr": "Sommeil et santé intestinale"
+    },
+    "ar": "الأكل والنوم في وقت متأخر يرتبطان بصحة أمعاء وأيض أسوأ لدى المصابين بالسمنة",
+    "en": "Late-night eating and late sleep linked to poorer gut and metabolic health in obesity",
+    "fr": "Manger et dormir tard associés à une moins bonne santé intestinale et métabolique en cas d'obésité"
+  },
+  {
     "slug": "giredestrant-breast-cancer-fda-approval",
     "img": "hero-giredestrant-breast-cancer-fda-approval.webp",
     "langs": [
