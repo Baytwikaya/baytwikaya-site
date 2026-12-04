@@ -112,7 +112,9 @@ nav a.nav-neon::after,div#mobile-menu a.nav-neon::after{content:"";position:abso
                     <a href="guides" class="whitespace-nowrap text-gray-700 hover:text-teal-600 font-semibold transition">الأدلة</a>
                     <a href="centers" class="whitespace-nowrap nav-neon text-gray-700 hover:text-teal-600 transition">🏢 أصحاب المراكز</a>
                 </nav>
-                
+                <div class="hidden lg:block flex-shrink-0">
+                    <button class="open-modal-btn primary-bg hover:bg-teal-800 text-white px-6 py-2 rounded-full font-bold shadow-md transition transform hover:scale-105">إحجز موعدك</button>
+                </div>
             </div>
             <div id="mobile-menu" class="hidden lg:hidden bg-white border-t border-teal-100 flex-col py-4 px-6 space-y-4">
                 <a href="/" class="block text-gray-700 font-semibold text-lg border-b border-gray-100 pb-2">الرئيسية</a>
@@ -124,6 +126,7 @@ nav a.nav-neon::after,div#mobile-menu a.nav-neon::after{content:"";position:abso
                 <a href="news" class="flex items-center gap-2 text-amber-600 font-bold text-lg border-b border-gray-100 pb-2"><svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 20H5a2 2 0 01-2-2V6a2 2 0 012-2h10a2 2 0 012 2v1m2 13a2 2 0 01-2-2V7m2 13a2 2 0 002-2V9a2 2 0 00-2-2h-2m-4-3H9M7 16h6"></path></svg>الأخبار</a>
                 <a href="guides" class="block text-gray-700 font-semibold text-lg border-b border-gray-100 pb-2">الأدلة الشاملة</a>
                 <a href="centers" class="nav-neon block text-gray-700 font-semibold text-lg border-b border-gray-100 pb-2">🏢 أصحاب المراكز</a>
+            <button class="open-modal-btn w-full primary-bg hover:bg-teal-800 text-white px-6 py-3 rounded-xl font-bold shadow-md transition mt-2">إحجز موعدك الآن</button>
             </div>
         </div>
     </header>
@@ -1551,6 +1554,59 @@ fetch('https://api.github.com/repos/'+OWNER+'/'+REPO+'/contents/content/articles
   });
 })();
 </script>
+    <!-- نافذة استمارة الحجز -->
+    <div id="bookingModal" class="fixed inset-0 z-50 flex items-center justify-center bg-black bg-opacity-60 hidden opacity-0 transition-opacity duration-300">
+        <div class="bg-white rounded-2xl w-11/12 md:w-3/4 lg:w-1/3 p-6 md:p-8 relative transform scale-95 transition-transform duration-300" id="modalContent">
+            <button id="closeModal" class="absolute top-4 left-4 text-gray-500 hover:text-red-500"><svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path></svg></button>
+            <div class="text-center mb-6"><h3 class="text-2xl font-bold text-teal-800">طلب حجز موعد</h3></div>
+            <form name="booking_form" class="space-y-4">
+                
+                <div><label class="block mb-2">الاسم الكامل</label><input type="text" name="name" required class="w-full px-4 py-2 border rounded-lg"></div>
+                <div><label class="block mb-2">رقم الهاتف</label><input type="tel" name="phone" required dir="ltr" class="w-full px-4 py-2 border rounded-lg text-right"></div>
+                <div>
+                    <label class="block mb-2">الخدمة المطلوبة</label>
+                    <select name="service" required class="w-full px-4 py-2 border rounded-lg">
+                        <option value="" disabled selected>اختر الخدمة...</option>
+                        <option value="الحجامة">الحجامة الطبية والنبوية</option>
+                        <option value="تقويم العظام">تقويم العظام والمفاصل</option>
+                        <option value="المساج العلاجي">المساج العلاجي</option>
+                        <option value="الوخز بالإبر الصينية">الوخز بالإبر الصينية</option>
+                    </select>
+                </div>
+                <div><label class="block mb-2">تاريخ الموعد المفضل</label><input type="date" name="date" class="w-full px-4 py-2 border rounded-lg"></div>
+                <div class="pt-2"><button type="submit" class="w-full primary-bg hover:bg-teal-800 text-white font-bold py-3 px-4 rounded-lg">تأكيد طلب الحجز</button></div>
+            </form>
+        </div>
+    </div>
+
+    <!-- سكربت نافذة الحجز -->
+    <script>
+        const modal = document.getElementById('bookingModal');
+        const modalContent = document.getElementById('modalContent');
+        const openBtns = document.querySelectorAll('.open-modal-btn');
+        const closeModal = document.getElementById('closeModal');
+        const openModalFunc = (e) => { e.preventDefault(); const mm = document.getElementById('mobile-menu'); if (mm) { mm.classList.add('hidden'); mm.classList.remove('flex'); } modal.classList.remove('hidden'); setTimeout(() => { modal.classList.remove('opacity-0'); modalContent.classList.remove('scale-95'); }, 10); };
+        const closeModalFunc = () => { modal.classList.add('opacity-0'); modalContent.classList.add('scale-95'); setTimeout(() => { modal.classList.add('hidden'); }, 300); };
+        openBtns.forEach(btn => btn.addEventListener('click', openModalFunc));
+        const openOnBookingHash = () => { if (window.location.hash === '#booking') { openModalFunc(new Event('click')); } };
+        openOnBookingHash();
+        window.addEventListener('hashchange', openOnBookingHash);
+        closeModal.addEventListener('click', closeModalFunc);
+        modal.addEventListener('click', (e) => { if (e.target === modal) closeModalFunc(); });
+
+        const form = document.forms['booking_form'];
+        form.addEventListener('submit', e => {
+            e.preventDefault();
+            const fd = new FormData(form);
+            if (typeof gtag === 'function') { gtag('event', 'booking_request', { service: fd.get('service') || '' }); }
+            const lines = ['السلام عليكم، أريد حجز موعد في بيت الوقاية', 'الاسم: ' + (fd.get('name') || ''), 'الهاتف: ' + (fd.get('phone') || ''), 'الخدمة: ' + (fd.get('service') || '')];
+            const d = fd.get('date');
+            if (d) { lines.push('التاريخ المفضل: ' + d); }
+            window.open('https://wa.me/212664651301?text=' + encodeURIComponent(lines.join('\n')), '_blank');
+            form.reset();
+            closeModalFunc();
+        });
+    </script>
     <script src="news/news-data.js"></script>
     <script src="news/news-hub.js"></script>
 </body>
