@@ -5,6 +5,24 @@
    Used by news-article.js to build the related-articles block. */
 var BAYT_NEWS_DATA = [
   {
+    "slug": "vitamin-b12-muscle-weakness",
+    "img": "hero-vitamin-b12-muscle-weakness.webp",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "date": "2026-12-04",
+    "cat": {
+      "ar": "التغذية والعضلات",
+      "en": "Nutrition and muscles",
+      "fr": "Nutrition et muscles"
+    },
+    "ar": "نقص بسيط في فيتامين ب12 قد يضعف عضلاتك: ما الذي وجدته دراسة كورنيل؟",
+    "en": "Even a mild vitamin B12 shortfall may weaken your muscles: what did the Cornell study find?",
+    "fr": "Même une légère insuffisance en vitamine B12 peut affaiblir vos muscles : qu’a trouvé l’étude de Cornell ?"
+  },
+  {
     "slug": "late-night-eating-sleep-gut-health",
     "img": "hero-late-night-eating-sleep-gut-health.webp",
     "langs": [
