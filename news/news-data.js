@@ -5,6 +5,24 @@
    Used by news-article.js to build the related-articles block. */
 var BAYT_NEWS_DATA = [
   {
+    "slug": "high-impact-exercise-joint-replacement",
+    "img": "hero-high-impact-exercise-joint-replacement.webp",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "date": "2026-12-05",
+    "cat": {
+      "ar": "صحة المفاصل والعظام",
+      "en": "Joint and bone health",
+      "fr": "Santé des articulations et des os"
+    },
+    "ar": "التمارين عالية التأثير قد لا تضر المفاصل المصابة بالفصال العظمي كما كان يُعتقد",
+    "en": "High-impact exercise may not harm arthritic joints as much as once thought",
+    "fr": "L'exercice à fort impact ne nuirait pas aux articulations arthrosiques autant qu'on le pensait"
+  },
+  {
     "slug": "vitamin-b12-muscle-weakness",
     "img": "hero-vitamin-b12-muscle-weakness.webp",
     "langs": [
