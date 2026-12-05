@@ -5,6 +5,24 @@
    Used by news-article.js to build the related-articles block. */
 var BAYT_NEWS_DATA = [
   {
+    "slug": "exercise-vs-diet-longevity",
+    "img": "hero-exercise-vs-diet-longevity.webp",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "date": "2026-12-05",
+    "cat": {
+      "ar": "النشاط البدني وطول العمر",
+      "en": "Physical activity and longevity",
+      "fr": "Activité physique et longévité"
+    },
+    "ar": "التمارين ترتبط بطول العمر أكثر من النظام الغذائي، وفق مراجعة جديدة",
+    "en": "Exercise is linked to longevity more strongly than diet, new review finds",
+    "fr": "L'exercice est lié à la longévité plus fortement que l'alimentation, selon une nouvelle analyse"
+  },
+  {
     "slug": "high-impact-exercise-joint-replacement",
     "img": "hero-high-impact-exercise-joint-replacement.webp",
     "langs": [
