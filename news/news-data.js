@@ -5,6 +5,18 @@
    Used by news-article.js to build the related-articles block. */
 var BAYT_NEWS_DATA = [
   {
+    "slug": "l-carnitine-inflammation-warning",
+    "img": "hero-l-carnitine-inflammation-warning.webp",
+    "langs": [
+      "ar"
+    ],
+    "date": "2026-12-05",
+    "cat": {
+      "ar": "المكملات والالتهاب"
+    },
+    "ar": "إل-كارنيتين: مكمل التخسيس وبناء العضلات قد يفاقم الالتهاب — ماذا وجدت دراسة ييل في الفئران؟"
+  },
+  {
     "slug": "hand-foot-numbness-when-disease",
     "img": "hero-hand-foot-numbness-when-disease.webp",
     "langs": [
