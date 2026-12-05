@@ -5,6 +5,24 @@
    Used by news-article.js to build the related-articles block. */
 var BAYT_NEWS_DATA = [
   {
+    "slug": "hand-foot-numbness-when-disease",
+    "img": "hero-hand-foot-numbness-when-disease.webp",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "date": "2026-12-05",
+    "cat": {
+      "ar": "الأعصاب والصحة العامة",
+      "en": "Nerves and general health",
+      "fr": "Nerfs et santé générale"
+    },
+    "ar": "تنميل اليدين والقدمين.. متى يدل على مرض؟",
+    "en": "Numbness in the hands and feet: when does it signal disease?",
+    "fr": "Engourdissement des mains et des pieds : quand signale-t-il une maladie ?"
+  },
+  {
     "slug": "exercise-vs-diet-longevity",
     "img": "hero-exercise-vs-diet-longevity.webp",
     "langs": [
