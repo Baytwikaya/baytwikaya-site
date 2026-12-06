@@ -5,6 +5,18 @@
    Used by news-article.js to build the related-articles block. */
 var BAYT_NEWS_DATA = [
   {
+    "slug": "exercise-raises-active-vitamin-d",
+    "img": "hero-exercise-raises-active-vitamin-d.webp",
+    "langs": [
+      "ar"
+    ],
+    "date": "2026-12-06",
+    "cat": {
+      "ar": "الفيتامينات والنشاط البدني"
+    },
+    "ar": "التمارين المعتدلة ترفع مستوى فيتامين د النشط في الدم مباشرة"
+  },
+  {
     "slug": "l-carnitine-inflammation-warning",
     "img": "hero-l-carnitine-inflammation-warning.webp",
     "langs": [
