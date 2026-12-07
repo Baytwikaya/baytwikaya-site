@@ -5,6 +5,18 @@
    Used by news-article.js to build the related-articles block. */
 var BAYT_NEWS_DATA = [
   {
+    "slug": "resistance-training-nutrition-sarcopenia",
+    "img": "hero-resistance-training-nutrition-sarcopenia.webp",
+    "langs": [
+      "ar"
+    ],
+    "date": "2026-12-07",
+    "cat": {
+      "ar": "الشيخوخة الصحية والعضلات"
+    },
+    "ar": "تمارين المقاومة مع التغذية اليومية: قبضة أقوى لدى كبار السن المصابين بضمور العضلات"
+  },
+  {
     "slug": "exercise-raises-active-vitamin-d",
     "img": "hero-exercise-raises-active-vitamin-d.webp",
     "langs": [
