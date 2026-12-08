@@ -5,6 +5,18 @@
    Used by news-article.js to build the related-articles block. */
 var BAYT_NEWS_DATA = [
   {
+    "slug": "lower-back-pain-635-million-worldwide",
+    "img": "hero-lower-back-pain-635-million-worldwide.webp",
+    "langs": [
+      "ar"
+    ],
+    "date": "2026-12-08",
+    "cat": {
+      "ar": "المفاصل والظهر"
+    },
+    "ar": "635 مليون شخص يعيشون مع آلام أسفل الظهر: السبب الأول للإعاقة في العالم"
+  },
+  {
     "slug": "dairy-milk-sleep-quality",
     "img": "hero-dairy-milk-sleep-quality.webp",
     "langs": [
