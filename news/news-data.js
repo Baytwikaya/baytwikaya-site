@@ -5,6 +5,18 @@
    Used by news-article.js to build the related-articles block. */
 var BAYT_NEWS_DATA = [
   {
+    "slug": "dairy-milk-sleep-quality",
+    "img": "hero-dairy-milk-sleep-quality.webp",
+    "langs": [
+      "ar"
+    ],
+    "date": "2026-12-08",
+    "cat": {
+      "ar": "التغذية والنوم"
+    },
+    "ar": "الحليب ومنتجات الألبان مرتبطة بنوم أفضل: ماذا يقول تحليل تلوي لـ29 دراسة؟"
+  },
+  {
     "slug": "resistance-training-nutrition-sarcopenia",
     "img": "hero-resistance-training-nutrition-sarcopenia.webp",
     "langs": [
