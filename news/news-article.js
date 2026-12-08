@@ -257,9 +257,9 @@
         the category name (GISCUS_CATEGORY), then commit + push.
      Until the IDs are pasted, the "coming soon" note stays visible and no
      broken widget is shown. Commenters need a GitHub account to post. */
-  var GISCUS_REPO_ID = 'REPLACE-WITH-GISCUS-REPO-ID';
+  var GISCUS_REPO_ID = 'R_kgDOVRbD5w';
   var GISCUS_CATEGORY = 'Announcements';
-  var GISCUS_CATEGORY_ID = 'REPLACE-WITH-GISCUS-CATEGORY-ID';
+  var GISCUS_CATEGORY_ID = 'DIC_kwDOVRbD584DM-_s';
 
   function loadComments() {
     var section = document.getElementById('comments');
