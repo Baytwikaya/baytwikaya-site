@@ -245,8 +245,51 @@
     section.style.display = '';
   }
 
+  /* ---- comments (Giscus) ----
+     Activation (owner, one-time, ~5 minutes):
+     1. On GitHub: repo Baytwikaya/baytwikaya-site → Settings → General →
+        Features → enable "Discussions".
+     2. Install the giscus app on the repo: https://github.com/apps/giscus
+        (install on Baytwikaya/baytwikaya-site only).
+     3. Open https://giscus.app, fill repo "Baytwikaya/baytwikaya-site",
+        pick the discussion category, and copy the two IDs it shows.
+     4. Paste the two IDs below (GISCUS_REPO_ID / GISCUS_CATEGORY_ID) and
+        the category name (GISCUS_CATEGORY), then commit + push.
+     Until the IDs are pasted, the "coming soon" note stays visible and no
+     broken widget is shown. Commenters need a GitHub account to post. */
+  var GISCUS_REPO_ID = 'REPLACE-WITH-GISCUS-REPO-ID';
+  var GISCUS_CATEGORY = 'Announcements';
+  var GISCUS_CATEGORY_ID = 'REPLACE-WITH-GISCUS-CATEGORY-ID';
+
+  function loadComments() {
+    var section = document.getElementById('comments');
+    var box = document.getElementById('giscus-container');
+    if (!section || !box) return;
+    if (!GISCUS_REPO_ID || GISCUS_REPO_ID.indexOf('REPLACE') === 0) return;
+    if (!GISCUS_CATEGORY_ID || GISCUS_CATEGORY_ID.indexOf('REPLACE') === 0) return;
+    var soon = document.getElementById('comments-soon');
+    if (soon) soon.style.display = 'none';
+    var s = document.createElement('script');
+    s.src = 'https://giscus.app/client.js';
+    s.setAttribute('data-repo', 'Baytwikaya/baytwikaya-site');
+    s.setAttribute('data-repo-id', GISCUS_REPO_ID);
+    s.setAttribute('data-category', GISCUS_CATEGORY);
+    s.setAttribute('data-category-id', GISCUS_CATEGORY_ID);
+    s.setAttribute('data-mapping', 'pathname');
+    s.setAttribute('data-strict', '0');
+    s.setAttribute('data-reactions-enabled', '1');
+    s.setAttribute('data-emit-metadata', '0');
+    s.setAttribute('data-input-position', 'bottom');
+    s.setAttribute('data-theme', 'light');
+    s.setAttribute('data-lang', 'ar');
+    s.setAttribute('crossorigin', 'anonymous');
+    s.async = true;
+    box.appendChild(s);
+  }
+
   readingTime();
   wireShare();
   buildRelated();
+  loadComments();
   trackRead();
 })();

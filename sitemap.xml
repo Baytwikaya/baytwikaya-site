@@ -810,4 +810,34 @@
     <lastmod>2026-12-08</lastmod>
     <priority>0.7</priority>
   </url>
+  <url>
+    <loc>https://baytwikaya.site/feed.xml</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://baytwikaya.site/rss.xml</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://baytwikaya.site/atom.xml</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://baytwikaya.site/feeds/posts/default</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://baytwikaya.site/feeds/posts/summary</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://baytwikaya.site/feeds/comments/default</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.5</priority>
+  </url>
 </urlset>
