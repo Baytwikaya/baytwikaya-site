@@ -1,6 +1,6 @@
 importScripts("https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.sw.js");
 /* بيت الوقاية - Service Worker */
-const CACHE_NAME = 'baytwikaya-v218';
+const CACHE_NAME = 'baytwikaya-v219';
 const PRECACHE_URLS = [
     './',
     'faq',

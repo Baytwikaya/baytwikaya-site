@@ -5,6 +5,24 @@
    Used by news-article.js to build the related-articles block. */
 var BAYT_NEWS_DATA = [
   {
+    "slug": "tai-chi-bone-density-older-adults",
+    "img": "hero-tai-chi-bone-density-older-adults.webp",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "date": "2026-12-09",
+    "cat": {
+      "ar": "العظام والنشاط البدني",
+      "en": "Bones and physical activity",
+      "fr": "Os et activité physique"
+    },
+    "ar": "التاي تشي أفضل تمرين لكثافة عظام كبار السن، وفق تحليل شمل 81 تجربة",
+    "en": "Tai chi is the best exercise for older adults' bone density, analysis of 81 trials finds",
+    "fr": "Le tai-chi est le meilleur exercice pour la densité osseuse des seniors, selon une analyse de 81 essais"
+  },
+  {
     "slug": "lower-back-pain-635-million-worldwide",
     "img": "hero-lower-back-pain-635-million-worldwide.webp",
     "langs": [
