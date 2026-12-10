@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baytwikaya.site/news/gut-diet-index-copd-risk</loc>
+    <news:news>
+      <news:publication>
+        <news:name>بيت الوقاية</news:name>
+        <news:language>ar</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10</news:publication_date>
+      <news:title>غذاء صديق للميكروبيوم يرتبط بانخفاض خطر مرض الانسداد الرئوي المزمن بنسبة 20%</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baytwikaya.site/news/framingham-activity-dementia-risk</loc>
     <news:news>
       <news:publication>

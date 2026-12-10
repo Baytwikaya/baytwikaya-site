@@ -5,6 +5,18 @@
    Used by news-article.js to build the related-articles block. */
 var BAYT_NEWS_DATA = [
   {
+    "slug": "gut-diet-index-copd-risk",
+    "img": "hero-gut-diet-index-copd-risk.webp",
+    "langs": [
+      "ar"
+    ],
+    "date": "2026-12-10",
+    "cat": {
+      "ar": "التغذية وصحة الأمعاء"
+    },
+    "ar": "غذاء صديق للميكروبيوم يرتبط بانخفاض خطر مرض الانسداد الرئوي المزمن بنسبة 20%"
+  },
+  {
     "slug": "framingham-activity-dementia-risk",
     "img": "hero-framingham-activity-dementia-risk.webp",
     "langs": [
