@@ -5,6 +5,18 @@
    Used by news-article.js to build the related-articles block. */
 var BAYT_NEWS_DATA = [
   {
+    "slug": "framingham-activity-dementia-risk",
+    "img": "hero-framingham-activity-dementia-risk.webp",
+    "langs": [
+      "ar"
+    ],
+    "date": "2026-12-10",
+    "cat": {
+      "ar": "التمارين والدماغ"
+    },
+    "ar": "النشاط في منتصف العمر وبعده يرتبط بخطر خرف أقل بنسبة 41 إلى 45%"
+  },
+  {
     "slug": "tai-chi-bone-density-older-adults",
     "img": "hero-tai-chi-bone-density-older-adults.webp",
     "langs": [
