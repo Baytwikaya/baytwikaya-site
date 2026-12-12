@@ -5,6 +5,18 @@
    Used by news-article.js to build the related-articles block. */
 var BAYT_NEWS_DATA = [
   {
+    "slug": "hydration-kidney-stones-prevention",
+    "img": "hero-hydration-kidney-stones-prevention.webp",
+    "langs": [
+      "ar"
+    ],
+    "date": "2026-12-12",
+    "cat": {
+      "ar": "الترطيب والوقاية"
+    },
+    "ar": "زيادة بسيطة في شرب الماء ترتبط بانخفاض تكرار حصوات الكلى بنسبة 24%"
+  },
+  {
     "slug": "poor-sleep-brain-fluid-drainage",
     "img": "hero-poor-sleep-brain-fluid-drainage.webp",
     "langs": [
