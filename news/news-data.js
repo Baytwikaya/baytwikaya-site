@@ -5,6 +5,42 @@
    Used by news-article.js to build the related-articles block. */
 var BAYT_NEWS_DATA = [
   {
+    "slug": "five-quranic-fruits-health-evidence",
+    "img": "hero-five-quranic-fruits-health-evidence.webp",
+    "langs": [
+      "ar"
+    ],
+    "date": "2026-12-13",
+    "cat": {
+      "ar": "التغذية الصحية"
+    },
+    "ar": "خمس ثمرات ذكرها القرآن: ما الذي يثبته العلم عن فوائدها؟"
+  },
+  {
+    "slug": "food-colorings-contaminants-hypertension-heart-diabetes",
+    "img": "hero-food-colorings-contaminants-hypertension-heart-diabetes.webp",
+    "langs": [
+      "ar"
+    ],
+    "date": "2026-12-13",
+    "cat": {
+      "ar": "التغذية وصحة القلب"
+    },
+    "ar": "ملونات الأطعمة ومواد التغليف ترتبط بضغط وقلب وسكري"
+  },
+  {
+    "slug": "ultra-processed-foods-thigh-muscle-strength",
+    "img": "hero-ultra-processed-foods-thigh-muscle-strength.webp",
+    "langs": [
+      "ar"
+    ],
+    "date": "2026-12-13",
+    "cat": {
+      "ar": "التغذية وصحة العضلات والمفاصل"
+    },
+    "ar": "الأطعمة فائقة التصنيع ترتبط بعضلات فخذ أصغر وأضعف"
+  },
+  {
     "slug": "hydration-kidney-stones-prevention",
     "img": "hero-hydration-kidney-stones-prevention.webp",
     "langs": [

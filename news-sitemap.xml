@@ -2,6 +2,39 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baytwikaya.site/news/five-quranic-fruits-health-evidence</loc>
+    <news:news>
+      <news:publication>
+        <news:name>بيت الوقاية</news:name>
+        <news:language>ar</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13</news:publication_date>
+      <news:title>خمس ثمرات ذكرها القرآن: ما الذي يثبته العلم عن فوائدها؟</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baytwikaya.site/news/food-colorings-contaminants-hypertension-heart-diabetes</loc>
+    <news:news>
+      <news:publication>
+        <news:name>بيت الوقاية</news:name>
+        <news:language>ar</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13</news:publication_date>
+      <news:title>ملونات الأطعمة ومواد التغليف ترتبط بضغط وقلب وسكري</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baytwikaya.site/news/ultra-processed-foods-thigh-muscle-strength</loc>
+    <news:news>
+      <news:publication>
+        <news:name>بيت الوقاية</news:name>
+        <news:language>ar</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13</news:publication_date>
+      <news:title>الأطعمة فائقة التصنيع ترتبط بعضلات فخذ أصغر وأضعف</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baytwikaya.site/news/hydration-kidney-stones-prevention</loc>
     <news:news>
       <news:publication>
