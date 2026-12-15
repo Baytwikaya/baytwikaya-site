@@ -5,6 +5,42 @@
    Used by news-article.js to build the related-articles block. */
 var BAYT_NEWS_DATA = [
   {
+    "slug": "ultra-processed-foods-biological-aging",
+    "img": "hero-ultra-processed-foods-biological-aging.webp",
+    "langs": [
+      "ar"
+    ],
+    "date": "2026-12-15",
+    "cat": {
+      "ar": "التغذية والشيخوخة الصحية"
+    },
+    "ar": "النقانق ورقائق البطاطس والمشروبات المحلاة: أغذية فائقة التصنيع ترتبط بشيخوخة بيولوجية أسرع"
+  },
+  {
+    "slug": "diet-quality-vs-food-processing-plant-based",
+    "img": "hero-diet-quality-vs-food-processing-plant-based.webp",
+    "langs": [
+      "ar"
+    ],
+    "date": "2026-12-15",
+    "cat": {
+      "ar": "التغذية وصحة القلب والسكري"
+    },
+    "ar": "«نباتي» لا يكفي: جودة طعامك أهم من درجة تصنيعه لقلبك وسكّرك"
+  },
+  {
+    "slug": "nocebo-health-anxiety-internet-symptoms",
+    "img": "hero-nocebo-health-anxiety-internet-symptoms.webp",
+    "langs": [
+      "ar"
+    ],
+    "date": "2026-12-15",
+    "cat": {
+      "ar": "الصحة النفسية والتوتر"
+    },
+    "ar": "قرأت عن المرض فشعرت بأعراضه؟ هكذا يصنع القلق الصحي الرقمي وتأثير النوسيبو أعراضاً حقيقية"
+  },
+  {
     "slug": "five-quranic-fruits-health-evidence",
     "img": "hero-five-quranic-fruits-health-evidence.webp",
     "langs": [
