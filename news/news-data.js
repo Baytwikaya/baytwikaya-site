@@ -5,6 +5,18 @@
    Used by news-article.js to build the related-articles block. */
 var BAYT_NEWS_DATA = [
   {
+    "slug": "calcium-vitamin-d-fractures-bmj",
+    "img": "hero-calcium-vitamin-d-fractures-bmj.webp",
+    "langs": [
+      "ar"
+    ],
+    "date": "2026-12-16",
+    "cat": {
+      "ar": "الفيتامينات والمعادن والعظام"
+    },
+    "ar": "الكالسيوم وفيتامين د لا يمنعان الكسور والسقوط: مراجعة 69 تجربة"
+  },
+  {
     "slug": "ultra-processed-foods-biological-aging",
     "img": "hero-ultra-processed-foods-biological-aging.webp",
     "langs": [
