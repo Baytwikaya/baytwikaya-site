@@ -5,6 +5,18 @@
    Used by news-article.js to build the related-articles block. */
 var BAYT_NEWS_DATA = [
   {
+    "slug": "coffee-stroke-risk",
+    "img": "hero-coffee-stroke-risk.webp",
+    "langs": [
+      "ar"
+    ],
+    "date": "2026-12-17",
+    "cat": {
+      "ar": "التغذية والقلب"
+    },
+    "ar": "كوبان إلى ثلاثة أكواب من القهوة يومياً يرتبطان بانخفاض خطر السكتة الدماغية"
+  },
+  {
     "slug": "calcium-vitamin-d-fractures-bmj",
     "img": "hero-calcium-vitamin-d-fractures-bmj.webp",
     "langs": [
