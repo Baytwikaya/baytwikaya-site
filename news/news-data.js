@@ -5,6 +5,18 @@
    Used by news-article.js to build the related-articles block. */
 var BAYT_NEWS_DATA = [
   {
+    "slug": "small-changes-longevity-span",
+    "img": "hero-small-changes-longevity-span.webp",
+    "langs": [
+      "ar"
+    ],
+    "date": "2026-12-18",
+    "cat": {
+      "ar": "طول العمر والوقاية"
+    },
+    "ar": "تغييرات صغيرة مجتمعة في النوم والحركة والغذاء ترتبط بسنة عمر إضافية"
+  },
+  {
     "slug": "coffee-stroke-risk",
     "img": "hero-coffee-stroke-risk.webp",
     "langs": [
