@@ -5,6 +5,18 @@
    Used by news-article.js to build the related-articles block. */
 var BAYT_NEWS_DATA = [
   {
+    "slug": "weekend-warrior-osteoarthritis-risk",
+    "img": "hero-weekend-warrior-osteoarthritis-risk.webp",
+    "langs": [
+      "ar"
+    ],
+    "date": "2026-12-19",
+    "cat": {
+      "ar": "المفاصل والنشاط البدني"
+    },
+    "ar": "رياضة عطلة نهاية الأسبوع وحدها ترتبط بانخفاض خطر التهاب المفاصل بنسبة 11%"
+  },
+  {
     "slug": "small-changes-longevity-span",
     "img": "hero-small-changes-longevity-span.webp",
     "langs": [
