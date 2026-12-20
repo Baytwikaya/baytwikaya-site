@@ -5,6 +5,18 @@
    Used by news-article.js to build the related-articles block. */
 var BAYT_NEWS_DATA = [
   {
+    "slug": "vilpa-bursts-dementia-risk",
+    "img": "hero-vilpa-bursts-dementia-risk.webp",
+    "langs": [
+      "ar"
+    ],
+    "date": "2026-12-20",
+    "cat": {
+      "ar": "التمارين والدماغ"
+    },
+    "ar": "رشقات قصيرة من الحركة القوية ترتبط بخطر خرف أقل بنحو النصف"
+  },
+  {
     "slug": "weekend-warrior-osteoarthritis-risk",
     "img": "hero-weekend-warrior-osteoarthritis-risk.webp",
     "langs": [
