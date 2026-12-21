@@ -5,6 +5,18 @@
    Used by news-article.js to build the related-articles block. */
 var BAYT_NEWS_DATA = [
   {
+    "slug": "exercise-chronic-musculoskeletal-pain-sleep",
+    "img": "hero-exercise-chronic-musculoskeletal-pain-sleep.webp",
+    "langs": [
+      "ar"
+    ],
+    "date": "2026-12-21",
+    "cat": {
+      "ar": "النشاط البدني والألم المزمن"
+    },
+    "ar": "التمارين الهوائية للنوم وتمارين العقل والجسم للألم المزمن"
+  },
+  {
     "slug": "vilpa-bursts-dementia-risk",
     "img": "hero-vilpa-bursts-dementia-risk.webp",
     "langs": [
