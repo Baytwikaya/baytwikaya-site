@@ -17,7 +17,7 @@
   </url>
   <url>
     <loc>https://baytwikaya.site/prices</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
@@ -49,11 +49,6 @@
     <loc>https://baytwikaya.site/contact</loc>
     <lastmod>2026-12-04</lastmod>
     <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://baytwikaya.site/privacy</loc>
-    <lastmod>2026-12-04</lastmod>
-    <priority>0.6</priority>
   </url>
   <url>
     <loc>https://baytwikaya.site/news</loc>
@@ -721,41 +716,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://baytwikaya.site/disclaimer</loc>
-    <lastmod>2026-12-04</lastmod>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://baytwikaya.site/terms</loc>
-    <lastmod>2026-12-04</lastmod>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://baytwikaya.site/editorial</loc>
-    <lastmod>2026-12-04</lastmod>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://baytwikaya.site/site-index</loc>
-    <lastmod>2026-12-04</lastmod>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://baytwikaya.site/cookie-policy</loc>
-    <lastmod>2026-12-04</lastmod>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://baytwikaya.site/cookie-preferences</loc>
-    <lastmod>2026-12-04</lastmod>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://baytwikaya.site/accessibility</loc>
-    <lastmod>2026-12-04</lastmod>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://baytwikaya.site/guides</loc>
     <lastmod>2026-12-04</lastmod>
     <priority>0.8</priority>
@@ -809,36 +769,6 @@
     <loc>https://baytwikaya.site/news/lower-back-pain-635-million-worldwide</loc>
     <lastmod>2026-12-08</lastmod>
     <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://baytwikaya.site/feed.xml</loc>
-    <lastmod>2026-12-08</lastmod>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://baytwikaya.site/rss.xml</loc>
-    <lastmod>2026-12-08</lastmod>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://baytwikaya.site/atom.xml</loc>
-    <lastmod>2026-12-08</lastmod>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://baytwikaya.site/feeds/posts/default</loc>
-    <lastmod>2026-12-08</lastmod>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://baytwikaya.site/feeds/posts/summary</loc>
-    <lastmod>2026-12-08</lastmod>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://baytwikaya.site/feeds/comments/default</loc>
-    <lastmod>2026-12-08</lastmod>
-    <priority>0.5</priority>
   </url>
   <url>
     <loc>https://baytwikaya.site/news/tai-chi-bone-density-older-adults</loc>
