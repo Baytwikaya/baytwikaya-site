@@ -5,6 +5,18 @@
    Used by news-article.js to build the related-articles block. */
 var BAYT_NEWS_DATA = [
   {
+    "slug": "fiber-supplements-gut-trial",
+    "img": "hero-fiber-supplements-gut-trial.webp",
+    "langs": [
+      "ar"
+    ],
+    "date": "2026-12-22",
+    "cat": {
+      "ar": "صحة الأمعاء والهضم"
+    },
+    "ar": "مكملات الألياف تحسّن الشبع وصحة الأمعاء دون تحسين مؤشرات القلب والأيض"
+  },
+  {
     "slug": "exercise-chronic-musculoskeletal-pain-sleep",
     "img": "hero-exercise-chronic-musculoskeletal-pain-sleep.webp",
     "langs": [
