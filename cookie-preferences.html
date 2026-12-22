@@ -1,7 +1,6 @@
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
-    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8565132672806921" crossorigin="anonymous"></script>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>تفضيلات ملفات تعريف الارتباط | بيت الوقاية</title>
@@ -117,7 +116,7 @@ nav a.nav-neon::after,div#mobile-menu a.nav-neon::after{content:"";position:abso
 
     <main class="flex-grow py-10 px-4 w-full">
         <div class="max-w-3xl mx-auto">
-            <p class="text-gray-400 text-sm mb-3">آخر تحديث: 29 نوفمبر 2026</p>
+            <p class="text-gray-400 text-sm mb-3">آخر تحديث: 22 ديسمبر 2026</p>
             <h1 class="text-3xl md:text-5xl font-bold text-teal-900 mb-6 leading-snug">تفضيلات ملفات تعريف الارتباط</h1>
 
             <div class="article-body text-lg text-gray-700">
@@ -139,11 +138,9 @@ nav a.nav-neon::after,div#mobile-menu a.nav-neon::after{content:"";position:abso
                 <p>تفضيل اللغة، واختيار الكوكيز، والمقالات المحفوظة. يحتاجها الموقع ليعمل، ولا يمكن إيقافها.</p>
                 <h3>ملفات التحليل — Google Analytics</h3>
                 <p>بيانات مجهولة عن الزيارات، لفهم استخدام الموقع وتحسينه.</p>
-                <h3>ملفات الإعلانات — Google AdSense</h3>
-                <p>لعرض إعلانات مناسبة، بناءً على زياراتك السابقة.</p>
 
-                <p>إذا رفضت، لن نستخدم ملفات التحليل والإعلانات، وسيستمر الموقع في العمل بشكل طبيعي. ويمكنك تغيير اختيارك في أي وقت من هذه الصفحة. وتفاصيل كل نوع من الملفات في صفحة سياسة الكوكيز.</p>
-                <p class="text-sm text-gray-500">آخر تحديث: 29 نوفمبر 2026.</p>
+                <p>إذا رفضت، لن نستخدم ملفات التحليل، وسيستمر الموقع في العمل بشكل طبيعي. ويمكنك تغيير اختيارك في أي وقت من هذه الصفحة. وتفاصيل كل نوع من الملفات في صفحة سياسة الكوكيز.</p>
+                <p class="text-sm text-gray-500">آخر تحديث: 22 ديسمبر 2026.</p>
             </div>
 
 
@@ -192,7 +189,7 @@ nav a.nav-neon::after,div#mobile-menu a.nav-neon::after{content:"";position:abso
 <script>
 (function(){
   var KEY='bayt-cookie-consent';
-  function setConsent(v){ if(typeof gtag==='function'){ gtag('consent','update',{'analytics_storage':v,'ad_storage':v,'ad_user_data':v,'ad_personalization':v}); } }
+  function setConsent(v){ if(typeof gtag==='function'){ gtag('consent','update',{'analytics_storage':v}); } }
   var banner=document.getElementById('bayt-cookie-banner');
   if(!banner){ return; }
   var saved=null;
@@ -218,7 +215,7 @@ nav a.nav-neon::after,div#mobile-menu a.nav-neon::after{content:"";position:abso
   var statusEl=document.getElementById('cookie-current-choice');
   function label(v){ if(v==='accepted'){return 'قبلت الكل — ملفات التحليل والإعلانات تعمل.';} if(v==='declined'){return 'رفضت الكل — ملفات التحليل والإعلانات متوقفة.';} return 'لم تختر بعد — سيظهر لك شريط الكوكيز في أول زيارة.'; }
   function refresh(){ var v=null; try{ v=localStorage.getItem(KEY); }catch(e){} if(statusEl){ statusEl.textContent=label(v); } }
-  function setConsent(v){ if(typeof gtag==='function'){ gtag('consent','update',{'analytics_storage':v,'ad_storage':v,'ad_user_data':v,'ad_personalization':v}); } }
+  function setConsent(v){ if(typeof gtag==='function'){ gtag('consent','update',{'analytics_storage':v}); } }
   function choose(c){ try{ localStorage.setItem(KEY,c); }catch(e){} setConsent(c==='accepted'?'granted':'denied'); refresh(); }
   var acc=document.getElementById('cookie-accept-all');
   var dec=document.getElementById('cookie-decline-all');
