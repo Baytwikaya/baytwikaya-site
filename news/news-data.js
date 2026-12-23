@@ -5,6 +5,18 @@
    Used by news-article.js to build the related-articles block. */
 var BAYT_NEWS_DATA = [
   {
+    "slug": "resistance-training-failure-frail-elderly",
+    "img": "hero-resistance-training-failure-frail-elderly.webp",
+    "langs": [
+      "ar"
+    ],
+    "date": "2026-12-23",
+    "cat": {
+      "ar": "العضلات والشيخوخة الصحية"
+    },
+    "ar": "التمرين حتى الإجهاد يقوّي كبار السن الضعفاء بأي وزن: قوة ضغط الساقين +25% في 12 أسبوعاً"
+  },
+  {
     "slug": "fiber-supplements-gut-trial",
     "img": "hero-fiber-supplements-gut-trial.webp",
     "langs": [
