@@ -5,6 +5,18 @@
    Used by news-article.js to build the related-articles block. */
 var BAYT_NEWS_DATA = [
   {
+    "slug": "sleep-osteoporosis-risk",
+    "img": "hero-sleep-osteoporosis-risk.webp",
+    "langs": [
+      "ar"
+    ],
+    "date": "2026-12-24",
+    "cat": {
+      "ar": "النوم وصحة العظام"
+    },
+    "ar": "النوم القصير وغير المنتظم والمتقطع يرتبط بخطر أعلى لهشاشة العظام"
+  },
+  {
     "slug": "resistance-training-failure-frail-elderly",
     "img": "hero-resistance-training-failure-frail-elderly.webp",
     "langs": [
