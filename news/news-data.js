@@ -5,6 +5,18 @@
    Used by news-article.js to build the related-articles block. */
 var BAYT_NEWS_DATA = [
   {
+    "slug": "first-meal-timing-mortality",
+    "img": "hero-first-meal-timing-mortality.webp",
+    "langs": [
+      "ar"
+    ],
+    "date": "2026-12-25",
+    "cat": {
+      "ar": "التغذية وطول العمر"
+    },
+    "ar": "تأخير الوجبة الأولى إلى ما بعد الظهر يرتبط بخطر وفاة أعلى بنسبة 29%"
+  },
+  {
     "slug": "sleep-osteoporosis-risk",
     "img": "hero-sleep-osteoporosis-risk.webp",
     "langs": [
