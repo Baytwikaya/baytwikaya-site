@@ -5,6 +5,18 @@
    Used by news-article.js to build the related-articles block. */
 var BAYT_NEWS_DATA = [
   {
+    "slug": "sarcopenia-nutrition-strategies-review",
+    "img": "hero-sarcopenia-nutrition-strategies-review.webp",
+    "langs": [
+      "ar"
+    ],
+    "date": "2026-12-26",
+    "cat": {
+      "ar": "التغذية وصحة العضلات"
+    },
+    "ar": "البروتين وحمية البحر المتوسط في صدارة حماية عضلات كبار السن"
+  },
+  {
     "slug": "first-meal-timing-mortality",
     "img": "hero-first-meal-timing-mortality.webp",
     "langs": [
