@@ -1,6 +1,6 @@
 importScripts("https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.sw.js");
 /* بيت الوقاية - Service Worker */
-const CACHE_NAME = 'baytwikaya-v245';
+const CACHE_NAME = 'baytwikaya-v246';
 const PRECACHE_URLS = [
     './',
     'faq',
@@ -56,13 +56,15 @@ self.addEventListener('fetch', (event) => {
         event.respondWith(
             fetch(request)
                 .then((response) => {
-                    const copy = response.clone();
-                    caches.open(CACHE_NAME)
-                        .then((cache) => cache.put(request, copy))
-                        .catch(() => {});
+                    if (response.ok) {
+                        const copy = response.clone();
+                        caches.open(CACHE_NAME)
+                            .then((cache) => cache.put(request, copy))
+                            .catch(() => {});
+                    }
                     return response;
                 })
-                .catch(() => caches.match(request).then((cached) => cached || caches.match('./')))
+                .catch(() => caches.match(request).then((cached) => cached || new Response('غير متصل بالإنترنت، حاول مرة أخرى.', {status: 503, headers: {'Content-Type': 'text/html; charset=utf-8'}})))
         );
         return;
     }
@@ -73,13 +75,15 @@ self.addEventListener('fetch', (event) => {
             }
             return fetch(request)
                 .then((response) => {
-                    const copy = response.clone();
-                    caches.open(CACHE_NAME)
-                        .then((cache) => cache.put(request, copy))
-                        .catch(() => {});
+                    if (response.ok) {
+                        const copy = response.clone();
+                        caches.open(CACHE_NAME)
+                            .then((cache) => cache.put(request, copy))
+                            .catch(() => {});
+                    }
                     return response;
                 })
-                .catch(() => caches.match('./'));
+                .catch(() => new Response('', {status: 504}));
         })
     );
 });
