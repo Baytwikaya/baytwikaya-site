@@ -5,6 +5,18 @@
    Used by news-article.js to build the related-articles block. */
 var BAYT_NEWS_DATA = [
   {
+    "slug": "neck-pain-exercise-types",
+    "img": "hero-neck-pain-exercise-types.webp",
+    "langs": [
+      "ar"
+    ],
+    "date": "2026-12-27",
+    "cat": {
+      "ar": "المفاصل والتمارين"
+    },
+    "ar": "ألم الرقبة: أربعة أنواع من التمارين تخفف العجز الوظيفي"
+  },
+  {
     "slug": "sarcopenia-nutrition-strategies-review",
     "img": "hero-sarcopenia-nutrition-strategies-review.webp",
     "langs": [
