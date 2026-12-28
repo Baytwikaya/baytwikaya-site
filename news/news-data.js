@@ -5,6 +5,18 @@
    Used by news-article.js to build the related-articles block. */
 var BAYT_NEWS_DATA = [
   {
+    "slug": "vitamin-d-muscles-meta-analysis",
+    "img": "hero-vitamin-d-muscles-meta-analysis.webp",
+    "langs": [
+      "ar"
+    ],
+    "date": "2026-12-28",
+    "cat": {
+      "ar": "الفيتامينات والمعادن والعضلات"
+    },
+    "ar": "فيتامين د لا يقوّي العضلات: تحليل 54 تجربة يجد لا فائدة ملموسة سريرياً"
+  },
+  {
     "slug": "neck-pain-exercise-types",
     "img": "hero-neck-pain-exercise-types.webp",
     "langs": [
