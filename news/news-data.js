@@ -5,6 +5,18 @@
    Used by news-article.js to build the related-articles block. */
 var BAYT_NEWS_DATA = [
   {
+    "slug": "mediterranean-diet-stroke-women",
+    "img": "hero-mediterranean-diet-stroke-women.webp",
+    "langs": [
+      "ar"
+    ],
+    "date": "2026-12-29",
+    "cat": {
+      "ar": "التغذية والوقاية"
+    },
+    "ar": "حمية البحر المتوسط ترتبط بخطر سكتة أقل بنسبة 18% لدى النساء"
+  },
+  {
     "slug": "vitamin-d-muscles-meta-analysis",
     "img": "hero-vitamin-d-muscles-meta-analysis.webp",
     "langs": [
