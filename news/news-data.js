@@ -5,6 +5,18 @@
    Used by news-article.js to build the related-articles block. */
 var BAYT_NEWS_DATA = [
   {
+    "slug": "ultra-processed-foods-blood-cancers",
+    "img": "hero-ultra-processed-foods-blood-cancers.webp",
+    "langs": [
+      "ar"
+    ],
+    "date": "2026-12-30",
+    "cat": {
+      "ar": "التغذية والوقاية"
+    },
+    "ar": "الأغذية فائقة المعالجة ترتبط بخطر أعلى لسرطانات الدم النخاعية"
+  },
+  {
     "slug": "mediterranean-diet-stroke-women",
     "img": "hero-mediterranean-diet-stroke-women.webp",
     "langs": [
